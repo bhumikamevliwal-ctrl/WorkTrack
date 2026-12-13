@@ -22,7 +22,7 @@ public class DBConnection {
     // Example: private static final String PASSWORD = "root"; 
     // or: private static final String PASSWORD = "password123";
     // =========================================================================
-    private static final String PASSWORD = "bhumika123";
+    private static final String PASSWORD = "your sql password";
 
     // Static block to load MySQL JDBC Driver when class is loaded
     static {
